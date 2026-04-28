@@ -1,0 +1,9 @@
+===== FACTURA =====
+Cliente: Raquel
+
+Producto: producto 1
+Cantidad: 50
+Subtotal: 100000.0
+
+-------------------
+Total: 113000.0
